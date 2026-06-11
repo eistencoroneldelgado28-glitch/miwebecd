@@ -1,27 +1,318 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Mi primera página</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi FanPage Personal</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#333;
+        line-height:1.6;
+    }
+
+    header{
+        background:#0d6efd;
+        color:white;
+        text-align:center;
+        padding:40px;
+    }
+
+    header img{
+        width:150px;
+        height:150px;
+        border-radius:50%;
+        border:4px solid white;
+        margin-bottom:15px;
+    }
+
+    nav{
+        background:#222;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    nav a:hover{
+        color:#0d6efd;
+    }
+
+    .container{
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+        padding:20px;
+    }
+
+    section{
+        background:white;
+        margin:20px 0;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 2px 5px rgba(0,0,0,.1);
+    }
+
+    h2{
+        color:#0d6efd;
+        margin-bottom:15px;
+    }
+
+    ul{
+        margin-left:20px;
+    }
+
+    .skills{
+        display:flex;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .card{
+        flex:1;
+        min-width:250px;
+        background:#f8f9fa;
+        padding:15px;
+        border-radius:8px;
+    }
+
+    .proyectos{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .proyecto{
+        background:#f8f9fa;
+        padding:15px;
+        border-radius:8px;
+    }
+
+    form{
+        display:flex;
+        flex-direction:column;
+    }
+
+    input, textarea{
+        padding:10px;
+        margin:10px 0;
+        border:1px solid #ccc;
+        border-radius:5px;
+    }
+
+    button{
+        background:#0d6efd;
+        color:white;
+        border:none;
+        padding:12px;
+        cursor:pointer;
+        border-radius:5px;
+    }
+
+    button:hover{
+        background:#084298;
+    }
+
+    footer{
+        text-align:center;
+        background:#222;
+        color:white;
+        padding:20px;
+        margin-top:20px;
+    }
+</style>
 </head>
 <body>
-    <header>
-        <h1>Bienvenido a mi sitio web</h1>
-    </header>
 
-    <nav>
-        <a href="#">Inicio</a> |
-        <a href="#">Acerca de</a> |
-        <a href="#">Contacto</a>
-    </nav>
+<header>
+    <img src="eistin.jpeg" alt="Foto Profesional">
+    <h1>Eistin Coronel Delgado</h1>
+    <p>Talller de Programacion Web | Estudiante de computacion e informatica</p>
+    <p>Muchacho fiel | Me encanta jugar futbol</p>	
+</header>
 
-    <main>
-        <h2>Contenido principal</h2>
-        <p>Este es un ejemplo de página web sencilla con HTML.</p>
-    </main>
+<nav>
+    <a href="#informacion">Información</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#formacion">Formación</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
 
-    <footer>
-        <p>© 2026 - Todos los derechos reservados</p>
-    </footer>
+<div class="container">
+
+    <!-- 1. Información Personal -->
+    <section id="informacion">
+        <h2>1. Información Personal</h2>
+        <ul>
+            <li><strong>Nombre:</strong> Eistin Coronel Delgado</li>
+            <li><strong>Fecha de nacimiento:</strong> 05/01/1999</li>
+            <li><strong>Ciudad:</strong> Moyobamba, Perú</li>
+            <li><strong>Correo:</strong> eistencoroneldelgado28@gmail.com</li>
+            <li><strong>Teléfono:</strong> +51 926 586842</li>
+        </ul>
+    </section>
+
+    <!-- 2. Perfil Profesional -->
+    <section id="perfil">
+        <h2>2. Presentación o Perfil Profesional</h2>
+        <p>
+            Soy estudiante de computacion e informatica con interés en el
+            desarrollo web, bases de datos y tecnologías modernas.
+            Me llama la atencion crear el matenimiento de equipos de computo y aprender
+            constantemente nuevas herramientas tecnológicas.
+        </p>
+    </section>
+
+    <!-- 3. Formación Académica -->
+    <section id="formacion">
+        <h2>3. Formación Académica</h2>
+
+        <h3>computacion e informatica</h3>
+        <p>ISFER</p>
+        <p>2025 - Actualmente</p>
+
+        <h4>Cursos Relevantes:</h4>
+        <ul>
+            <li>Programación Web</li>
+            <li>Comercio Electronico</li>
+            <li>Produccion Audiovisual</li>
+            <li>Aplicaciones Moviles</li>
+        </ul>
+    </section>
+
+    <!-- 4. Habilidades -->
+    <section id="habilidades">
+        <h2>4. Habilidades</h2>
+
+        <div class="skills">
+
+            <div class="card">
+                <h3>Técnicas</h3>
+                <ul>
+                    <li>Soporte tecnico</li>
+					<li>Conocimientos Basicos de Programacion</li>
+					<li>Conocimientos Basicos de Ofimatica</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Blandas</h3>
+                <ul>
+                    <li>Trabajo en equipo</li>
+                    <li>Puntualidad</li>
+                    <li>Liderazgo</li>
+                    <li>Responsabilidad</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Experiencia -->
+    <section id="experiencia">
+        <h2>5. Experiencia Laboral</h2>
+
+        <h3>OPerario de Limpieza y Desinfeccion </h3>
+        <p><strong>Empresa:</strong> Bigboss Service</p>
+        <p><strong>Tiempo:</strong> Marzo 2020 - Actualidad</p>
+
+        <h4>Funciones:</h4>
+        <ul>
+            <li>Mantenimiento temas de altura en el hospital.</li>
+            <li>Mantenimiento de plantas de oxigeno.</li>
+            <li>Jardineria y areas asignadas.</li>
+        </ul>
+    </section>
+
+    <!-- 6. Proyectos -->
+    <section id="proyectos">
+        <h2>6. Proyectos Realizados</h2>
+
+        <div class="proyectos">
+
+            <div class="proyecto">
+                <h3>Sistema de Ventas de Tapiceria</h3>
+       
+            </div>
+
+            <div class="proyecto">
+                <h3>Sistema de Inventario</h3>
+             
+            </div>
+
+            <div class="proyecto">
+                <h3>Este Proyecto Sirve para tener todo en orden a nivel de nuestro negocio de tapiceria los ingresos y egresos haci tener una negocio ordenado</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. Certificaciones -->
+    <section>
+        <h2>7. Certificaciones</h2>
+        <ul>
+            <li>CERTIFICADO EN “LINEAMIENTOS GENERALES DE BIOSEGURIDAD, LIMPIEZA, DESINFECCION Y MANEJO DE RESIDUOS SOLIDOS A NIVEL HOSPITALARIOS” Desarrollado las fechas 12,15 y 23 de agosto del 2024.</li>
+            <li>CERTIFICADO EN “MANTENIMIENTO AL MOTOR”, organizado por la Escuela Superior de Empresa, Ingeniería y Tecnología, el mes de noviembre del 2024, con una duración de 50 horas académicas.</li>
+            <li>CERTIFICADO EN “LOS JUEGOS DEPORTIVOS LABORALES APRODELA 2024- NIVEL NACIONAL” realizado en la ciudad de ICA, del 02 al 09 de noviembre del 2024.</li>
+			<li>CERTIFICADO EN “EL CURSO DE ESPECIALIZACION EN OFIMATICA PROFESIONAL”, con duración de 200 horas lectivas. Realizado del 02/08/2024 al 04/12/2024.en la modalidad asincrónico en el centro de capacitación y desarrollo personal EDUCA CORP.</li>
+    </section>
+
+    <!-- 8. Portafolio -->
+    <section>
+        <h2>8. Portafolio</h2>
+        <p>
+            Puedes visualizar mis proyectos en:
+        </p>
+        <ul>
+            <li>correo: eistencoroneldelgado28@gmail.com</li>
+            <li>Portafolio Web: www.mipagina.com</li>
+        </ul>
+    </section>
+
+    <!-- 9. CV -->
+    <section>
+        <h2>9. Curriculum Vitae</h2>
+        <a href="cv.pdf" download>
+            <button>CURRICULUM VITAE -eistin coronel</button>
+        </a>
+    </section>
+
+    <!-- 10. Contacto -->
+    <section id="contacto">
+        <h2>10. Contacto</h2>
+
+        <form>
+            <input type="text" placeholder="Nombre" required>
+
+            <input type="email" placeholder="Correo Electrónico" required>
+
+            <textarea rows="5" placeholder="Mensaje"></textarea>
+
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 - FanPage Personal | Todos los derechos reservados</p>
+</footer>
+
 </body>
 </html>
